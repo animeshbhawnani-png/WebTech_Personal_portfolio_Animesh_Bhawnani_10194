@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Animesh Bhawnani - Computer Science Student & Web Developer Portfolio">
+    <title>Animesh | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <h2 class="logo">Personal Portfolio</h2>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home / Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-photo-frame">
+                    <div class="photo-frame-inner">
+                        <i class="fas fa-code"></i>
+                        <div class="tech-icons">
+                            <i class="fab fa-html5"></i>
+                            <i class="fab fa-css3-alt"></i>
+                            <i class="fab fa-js"></i>
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                    </div>
+                    <div class="frame-decoration"></div>
+                </div>
+                <p class="greeting">Hi, my name is</p>
+                <h1 class="hero-name"><span id="typing-text"></span><span class="typing-cursor">|</span></h1>
+                <h2 class="hero-title">I'm a Computer Science Student & Web Developer</h2>
+                <p class="hero-description">
+                    Passionate about programming and web development. 
+                    Always learning and building something new.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                About Me
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Hello! I'm Animesh, a Computer Science student with a passion for 
+                        web development and programming. I enjoy turning complex problems 
+                        into simple, beautiful, and intuitive solutions.
+                    </p>
+                    <p>
+                        When I'm not coding, you can find me exploring new technologies, 
+                        working on personal projects, or contributing to open-source. 
+                        I'm always eager to learn and take on new challenges.
+                    </p>
+                    <p>
+                        My approach combines technical expertise with creative problem-solving, 
+                        ensuring that every project I work on meets high standards of quality 
+                        and user experience.
+                    </p>
+                    <p>Here are a few technologies I've been working with recently:</p>
+                    <ul class="tech-list">
+                        <li><i class="fas fa-chevron-right"></i> C Programming</li>
+                        <li><i class="fas fa-chevron-right"></i> HTML & CSS</li>
+                        <li><i class="fas fa-chevron-right"></i> JavaScript</li>
+                        <li><i class="fas fa-chevron-right"></i> Git & GitHub</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">
+                Skills & Technologies
+            </h2>
+            <div class="skills-container">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-c"></i>
+                    </div>
+                    <h3>C Programming</h3>
+                    <p>Fundamental programming concepts and logic building</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML5</h3>
+                    <p>Semantic markup and modern web structure</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS3</h3>
+                    <p>Styling, animations, and responsive design</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>Interactive web applications and DOM manipulation</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3>Git & GitHub</h3>
+                    <p>Version control and collaborative development</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">
+                Featured Projects
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="image-placeholder">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-type">Featured Project</p>
+                        <h3 class="project-title">Pattern Logic Tool</h3>
+                        <p class="project-description">
+                            A C program that generates various numeric patterns with customizable 
+                            parameters. Demonstrates strong understanding of loops and logic.
+                        </p>
+                        <p class="project-features">
+                            • Customizable pattern generation • Efficient algorithm implementation 
+                            • Clean code structure • Educational tool for learning patterns
+                        </p>
+                        <div class="project-tech">
+                            <span>C</span>
+                            <span>Algorithms</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <div class="image-placeholder">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-type">Featured Project</p>
+                        <h3 class="project-title">To-Do List App</h3>
+                        <p class="project-description">
+                            A simple yet functional to-do list application built with JavaScript. 
+                            Features add, delete, and mark complete functionality with local storage.
+                        </p>
+                        <p class="project-features">
+                            • Task management • Local storage persistence • Intuitive user interface 
+                            • Responsive design • Real-time updates
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                Get In Touch
+            </h2>
+            <div class="contact-content">
+                <p class="contact-intro">
+                    I'm currently looking for new opportunities and interesting projects. 
+                    Whether you have a question or just want to say hi, I'll try my best 
+                    to get back to you!
+                </p>
+                <p class="contact-subtext">
+                    Open to collaborations, internships, and freelance opportunities. 
+                    Let's discuss how we can work together to bring your ideas to life.
+                </p>
+                <a href="mailto:animeshbhawnani@gmail.com" class="btn btn-primary btn-large">Say Hello</a>
+                <div class="social-links">
+                    <a href="https://github.com/animeshbhawnani-png" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:animeshbhawnani@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/animesh-bhawnani-aiml/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & Built by <span class="footer-name">Animesh Bhawnani</span></p>
+            <p class="footer-year">© 2025</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
